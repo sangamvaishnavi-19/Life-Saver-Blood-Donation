@@ -1,0 +1,170 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background: linear-gradient(135deg,#ffdde1,#ee9ca7);
+    color:#333;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+}
+
+/* TOP HEADER */
+.top-header{
+    background: linear-gradient(to right, #b31217, #e52d27);
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+.top-header h1{
+    font-size:38px;
+    margin-bottom:10px;
+}
+
+/* NAVIGATION */
+nav{
+    background:#7b0000;
+    padding:15px;
+    text-align:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 20px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ffd700;
+}
+
+/* HERO SECTION */
+ .hero{
+            height:90vh;
+            background: linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,0.55)),
+                        url('https://images.unsplash.com/photo-1615461066159-fea0960485d5');
+            background-size:cover;
+            background-position:center;
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            color:white;
+            padding:20px;
+        }
+
+.hero h2{
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.btn{
+    background:white;
+    color:#e52d27;
+    padding:12px 30px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+    display:inline-block;
+    border:none;
+    cursor:pointer;
+}
+
+.btn:hover{
+    background:#b31217;
+    color:white;
+    transform:scale(1.05);
+}
+
+/* SECTION STYLE */
+.section{
+    padding:80px 20px;
+    text-align:center;
+    flex:1;
+}
+.section p{
+    max-width:700px;   /* controls text width */
+    margin:20px auto;  /* centers the paragraph */
+    line-height:1.7;   /* better readability */
+}
+
+.section h2{
+    color:#b31217;
+    margin-bottom:20px;
+    font-size:32px;
+}
+
+/* CARDS */
+.card-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+    margin-top:30px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    width:260px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+/* FORM */
+form{
+    background:white;
+    max-width:400px;
+    margin:auto;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+    text-align:left;
+}
+
+input,select{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border-radius:10px;
+    border:1px solid #ccc;
+}
+
+input:focus,select:focus{
+    outline:none;
+    border:1px solid #e52d27;
+}
+
+footer{
+    background:#7b0000;
+    color:white;
+    text-align:center;
+    padding:20px;
+    
+}
